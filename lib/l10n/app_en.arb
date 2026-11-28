@@ -1,0 +1,34 @@
+{
+  "@@locale": "en",
+  "appTitle": "Contacts",
+  "loading": "Loading contacts…",
+  "searchHint": "Search by name",
+  "clearSearch": "Clear search",
+  "foundCount": "Found: {count}",
+  "@foundCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "sortAscending": "A–Z",
+  "sortDescending": "Z–A",
+  "sortTooltip": "Change sort order",
+  "noName": "No name",
+  "noPhone": "No phone number",
+  "hasEmail": "Has email",
+  "emptyAddressBook": "Your address book is empty",
+  "emptySearch": "No contacts match your search",
+  "accessDenied": "No access to contacts. Allow access to see your address book.",
+  "accessPermanentlyDenied": "Access to contacts is denied. The system will not ask again, so allow access in the app settings.",
+  "requestAccess": "Request access",
+  "openSettings": "Open settings",
+  "loadError": "Could not read contacts",
+  "retry": "Try again",
+  "phones": "Phone numbers",
+  "emails": "Email",
+  "organization": "Organization",
+  "addresses": "Addresses",
+  "websites": "Websites",
+  "dates": "Dates",
+  "notes": "Notes"
+}
