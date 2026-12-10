@@ -1,0 +1,50 @@
+{
+  "@@locale": "en",
+  "appTitle": "Channels",
+  "loginTitle": "Sign in",
+  "loginField": "Login",
+  "passwordField": "Password",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "loginButton": "Sign in",
+  "errorEmptyFields": "Enter login and password",
+  "errorInvalidCredentials": "Invalid login or password",
+  "errorNetwork": "Could not reach the server",
+  "errorServer": "Service temporarily unavailable",
+  "sessionExpired": "Session expired. Please sign in again",
+  "channelsTitle": "Channels",
+  "logout": "Sign out",
+  "logoutTitle": "Sign out?",
+  "logoutBody": "Drafts and unsent messages on this device will be deleted.",
+  "cancel": "Cancel",
+  "channelsEmpty": "No channels yet",
+  "retry": "Retry",
+  "refresh": "Refresh",
+  "selectChat": "Select a chat",
+  "closeChat": "Close chat",
+  "messagesEmpty": "No messages yet",
+  "loadOlder": "Load earlier messages",
+  "loadOlderFailed": "Could not load earlier messages",
+  "historyStart": "Beginning of the conversation",
+  "messageHint": "Message",
+  "send": "Send",
+  "statusSending": "Sending…",
+  "statusSent": "Sent",
+  "statusUncertain": "Could not confirm sending",
+  "retrySend": "Send again",
+  "returnToEditor": "Back to editor",
+  "retryDialogTitle": "Send again?",
+  "retryDialogBody": "The server may have received this message already. Sending it again may create a duplicate.",
+  "retryDialogConfirm": "Send anyway",
+  "imageFrom": "Image from {sender}",
+  "@imageFrom": {
+    "placeholders": {
+      "sender": {
+        "type": "String"
+      }
+    }
+  },
+  "openImageHint": "Open full screen",
+  "imageLoadFailed": "Could not load the image",
+  "closeImage": "Close image"
+}
