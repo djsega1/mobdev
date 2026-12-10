@@ -1,0 +1,108 @@
+{
+  "@@locale": "en",
+  "appTitle": "Channels",
+  "loginTitle": "Sign in",
+  "loginField": "Login",
+  "passwordField": "Password",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "loginButton": "Sign in",
+  "errorEmptyFields": "Enter login and password",
+  "errorInvalidCredentials": "Invalid login or password",
+  "errorNetwork": "Could not reach the server",
+  "errorServer": "Service temporarily unavailable",
+  "sessionExpired": "Session expired. Please sign in again",
+  "channelsTitle": "Channels",
+  "logout": "Sign out",
+  "logoutTitle": "Sign out?",
+  "logoutBody": "Saved messages, drafts, the send queue and notifications of this account on this device will be deleted.",
+  "cancel": "Cancel",
+  "channelsEmpty": "No channels yet",
+  "retry": "Retry",
+  "refresh": "Refresh",
+  "selectChat": "Select a chat",
+  "closeChat": "Close chat",
+  "messagesEmpty": "No messages yet",
+  "loadOlder": "Load earlier messages",
+  "loadOlderFailed": "Could not load earlier messages",
+  "historyStart": "Beginning of the conversation",
+  "messageHint": "Message",
+  "send": "Send",
+  "statusSending": "Sending…",
+  "statusSent": "Sent",
+  "statusUncertain": "Could not confirm sending",
+  "retrySend": "Send again",
+  "returnToEditor": "Back to editor",
+  "retryDialogTitle": "Send again?",
+  "retryDialogBody": "The server may have received this message already. Sending it again may create a duplicate.",
+  "retryDialogConfirm": "Send anyway",
+  "imageFrom": "Image from {sender}",
+  "@imageFrom": {
+    "placeholders": {
+      "sender": {
+        "type": "String"
+      }
+    }
+  },
+  "openImageHint": "Open full screen",
+  "imageLoadFailed": "Could not load the image",
+  "closeImage": "Close image",
+  "staleChannels": "Showing the saved channel list",
+  "staleMessages": "Showing saved messages",
+  "updating": "Updating…",
+  "chatNotLoaded": "This chat has not been loaded yet",
+  "chatNotLoadedHint": "Connect to the internet to load messages.",
+  "imageNeedsInternet": "This image is not saved on the device. Loading it requires an internet connection.",
+  "thumbUnavailable": "Preview is unavailable offline",
+  "newMessages": "New messages",
+  "notificationsEnable": "Turn on notifications",
+  "notificationsDisable": "Turn off notifications",
+  "notificationsBlocked": "Notifications are blocked in system settings",
+  "notificationsOn": "Notifications are on",
+  "notificationsOff": "Notifications are off",
+  "notificationsDenied": "Notification permission was not granted. Unread counters keep working.",
+  "muteChannel": "Mute channel",
+  "unmuteChannel": "Unmute channel",
+  "channelMuted": "Channel notifications are off",
+  "channelUnmuted": "Channel notifications are on",
+  "unreadCount": "{count, plural, one{{count} unread} other{{count} unread}}",
+  "notificationBody": "{count, plural, one{{count} new message} other{{count} new messages}}",
+  "notificationChannelName": "New messages",
+  "statusQueued": "Queued",
+  "statusFailed": "The server rejected the message",
+  "uncertainHint": "The server may have received it already. Check the conversation before retrying.",
+  "queueWaits": "Later messages in this channel wait until you decide what to do with this one.",
+  "editQueued": "Edit",
+  "cancelQueued": "Cancel",
+  "removeFromQueue": "Remove",
+  "editTitle": "Edit message",
+  "save": "Save",
+  "editTooLate": "Sending has already started, the message can no longer be edited",
+  "removeTitle": "Remove from queue?",
+  "removeBody": "The message disappears from this device only. If the server has already received it, it stays in the conversation.",
+  "loginToOpen": "Sign in as {user} to open channel {channel}",
+  "@unreadCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@notificationBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@loginToOpen": {
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "channel": {
+        "type": "String"
+      }
+    }
+  }
+}
